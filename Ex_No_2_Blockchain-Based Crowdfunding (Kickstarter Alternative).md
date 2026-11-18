@@ -2,6 +2,9 @@
 ## Aim:
 To create a decentralized crowdfunding platform where donors contribute funds only if the campaign goal is met.
 
+```
+Name:Kavinraj S
+Reg no:212223100019
 ## Algorithm:
 A project owner starts a campaign with a funding goal and deadline.
 
@@ -68,6 +71,7 @@ If the goal is met, the creator can withdraw funds.
 
 
 If the goal is not met, contributors can claim a refund.
+ <img width="1893" height="1078" alt="image" src="https://github.com/user-attachments/assets/bc3fac48-f8be-4ab2-b046-7beb519354c9" />
 
 
 # High-Level Overview:
@@ -77,3 +81,5 @@ Teaches decentralized fundraising.
 Avoids fraud by ensuring funds are only transferred if the goal is met.
 
 # RESULT: 
+   The Blockchain-Based Crowdfunding smart contract was successfully implemented, allowing contributors to donate ETH securely.
+
